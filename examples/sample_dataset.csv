@@ -1,0 +1,17 @@
+customer_id,age,income,credit_score,product_category,purchase_amount,gender,email
+1,25,50000,720,electronics,1200.00,M,user1@example.com
+2,32,75000,680,clothing,350.00,F,user2@example.com
+3,45,90000,750,electronics,2500.00,M,user3@example.com
+4,28,42000,620,groceries,85.00,F,user4@example.com
+5,55,120000,800,electronics,3500.00,M,user5@example.com
+6,38,60000,710,clothing,450.00,F,user6@example.com
+7,29,55000,690,groceries,120.00,M,user7@example.com
+8,,45000,640,electronics,800.00,F,user8@example.com
+9,41,80000,730,clothing,600.00,M,user9@example.com
+10,33,65000,700,groceries,95.00,F,user10@example.com
+11,27,48000,615,electronics,1100.00,M,user11@example.com
+12,50,95000,780,clothing,700.00,F,user12@example.com
+13,35,72000,725,electronics,1800.00,M,user13@example.com
+14,42,88000,760,groceries,140.00,F,user14@example.com
+15,30,52000,670,clothing,280.00,M,user15@example.com
+5,55,120000,800,electronics,3500.00,M,user5@example.com

@@ -1,0 +1,42 @@
+# Data Trust Scoring Framework — governance policies
+# All keys are optional; only declared rules are evaluated.
+
+required_columns:
+  - customer_id
+  - age
+  - purchase_amount
+  - product_category
+
+expected_types:
+  customer_id: numeric
+  age: numeric
+  income: numeric
+  purchase_amount: numeric
+
+allowed_file_types:
+  - .csv
+  - .json
+
+sensitive_columns:
+  - email
+  - phone
+  - ssn
+  - credit_card
+  - password
+  - account_number
+
+target_column: product_category
+max_class_imbalance_ratio: 3.0
+
+minimum_quality_score: 70.0
+max_missing_percentage: 20.0
+max_duplicate_percentage: 10.0
+require_checksum: true
+require_lineage: true
+
+required_metadata:
+  - dataset_id
+  - source_path
+  - row_count
+  - checksum
+  - ingested_at
